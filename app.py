@@ -8,7 +8,7 @@ import bcrypt
 
 DB_FILE = "chat.db"
 ADMIN_USER = "admin"
-ADMIN_PASS = "admin123"
+ADMIN_PASS = "dmina123"
 
 # -------------------------------
 # ユーティリティ
