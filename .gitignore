@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -210,3 +211,8 @@ venv/
 __pycache__/
 chat.db
 
+=======
+# Build folder and log file
+build/
+build.log
+>>>>>>> 79c43726818c76e8d36170d36dce39deca2628ce
